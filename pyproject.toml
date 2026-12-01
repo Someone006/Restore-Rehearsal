@@ -40,7 +40,7 @@ classifiers = [
   "Topic :: System :: Archiving :: Backup",
   "Topic :: System :: Systems Administration",
 ]
-dependencies = ["pathspec>=0.12,<1", "PyYAML>=6.0.2,<7"]
+dependencies = ["pathspec>=0.12,<2", "PyYAML>=6.0.2,<7"]
 
 [project.urls]
 Homepage = "https://someone006.github.io/Restore-Rehearsal/"
